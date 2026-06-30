@@ -215,7 +215,11 @@ export function mediaDaLista(numeros: number[]) {
     return Number((mediaL / numeros.length).toFixed(10))
 }
 
-export function contagemRegressiva(quantidade: number) {
+export function contagemRegressiva(quantidade: number)
+    {if (quantidade < 0) {
+        return "Me dê um número positivo"
+    }
+
     if (quantidade % 1) {
         return "Me dê um número inteiro"
     }
